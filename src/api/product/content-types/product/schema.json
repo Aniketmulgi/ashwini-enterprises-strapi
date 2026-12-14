@@ -1,0 +1,74 @@
+{
+  "kind": "collectionType",
+  "collectionName": "products",
+  "info": {
+    "singularName": "product",
+    "pluralName": "products",
+    "displayName": "Product",
+    "description": "Irrigation products, pipes, sprinklers, and mulching rolls with live pricing"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name_en": {
+      "type": "string",
+      "required": true
+    },
+    "name_kn": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name_en",
+      "required": true
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": ["drip", "sprinklers", "rainpipe", "mulching"],
+      "default": "drip",
+      "required": true
+    },
+    "subtitle_en": {
+      "type": "text"
+    },
+    "subtitle_kn": {
+      "type": "text"
+    },
+    "price": {
+      "type": "decimal",
+      "required": true
+    },
+    "unit_en": {
+      "type": "string",
+      "default": "per 500m Bundle",
+      "required": true
+    },
+    "unit_kn": {
+      "type": "string"
+    },
+    "specs_en": {
+      "type": "json"
+    },
+    "specs_kn": {
+      "type": "json"
+    },
+    "badge_en": {
+      "type": "string"
+    },
+    "badge_kn": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": ["images"]
+    },
+    "inStock": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}
